@@ -4,7 +4,7 @@ See https://github.com/bigskysoftware/htmx
 
 ## Requirements
 
-Java Development Kit 17+
+Java Development Kit 27+
 
 ## Run
 
@@ -14,4 +14,17 @@ Command line:
 ```
 
 Open a browser to : http://localhost:8080
+
+## Run with Docker
+
+With Docker installed and its daemon running, build the image (which also runs
+the tests) and start the application:
+
+```sh
+./docker-build.sh
+./docker-run.sh
+```
+
+Open http://localhost:8080 and press Ctrl+C to stop the container. The
+application is exposed only on the local machine.
 
