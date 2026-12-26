@@ -19,11 +19,11 @@
 		        <p>The calculator is implemented in Java using SpringBoot and Thymleaf.</p>
 				<p>
 				Server controlled time of day :
-				<span hx-sse="connect:/time_of_day swap:message"></span>
+				<span hx-ext="sse" sse-connect="/time_of_day" sse-swap="message"></span>
 				</p>
 				<p>
 				Last equals value:
-				<span hx-sse="connect:/last_equals_pressed swap:message"></span>
+				<span hx-ext="sse" sse-connect="/last_equals_pressed" sse-swap="message"></span>
 				</p>
 		    </div>
 		    <div class="col-6">
